@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use HoldTrack, its code, its weights or its test outputs, please cite the paper below."
+title: "HoldTrack: Two Decisions at Contact in Multi-Person Tracking"
+type: software
+version: "0.1.0"
+license: Apache-2.0
+repository-code: "https://github.com/TofBoubou/holdtrack"
+authors:
+  - family-names: "Bourdon"
+    given-names: "Théophane"
+preferred-citation:
+  type: article
+  title: "HoldTrack: Two Decisions at Contact in Multi-Person Tracking"
+  authors:
+    - family-names: "Bourdon"
+      given-names: "Théophane"
+  year: 2026
+  publisher:
+    name: "Zenodo"
+  doi: "10.5281/zenodo.24801067"
+  url: "https://doi.org/10.5281/zenodo.24801067"

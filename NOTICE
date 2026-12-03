@@ -1,0 +1,9 @@
+HoldTrack
+Copyright 2026 Théophane Bourdon
+
+This product includes software developed by Théophane Bourdon
+(https://github.com/TofBoubou/holdtrack).
+
+If you use HoldTrack, its code, its weights or its test outputs, please cite:
+Théophane Bourdon. HoldTrack: Two Decisions at Contact in Multi-Person Tracking.
+Zenodo, 2026. https://doi.org/10.5281/zenodo.24801067
